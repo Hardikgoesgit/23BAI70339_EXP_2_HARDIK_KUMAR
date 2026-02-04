@@ -1,0 +1,45 @@
+.home-page {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero-section {
+  background-color: #0B132B;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+/* About Section */
+.about-section {
+  background-color: #FFFFFF;
+  padding: 80px 20px;
+  min-height: 50vh;
+}
+
+/* Utility Classes */
+.min-vh-50 {
+  min-height: 50vh;
+}
+
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section,
+  .about-section {
+    padding: 60px 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section,
+  .about-section {
+    padding: 40px 15px;
+  }
+}
